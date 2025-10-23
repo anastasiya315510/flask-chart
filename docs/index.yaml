@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  flask-chart:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-10-23T19:52:56.962317594+03:00"
+    description: A Helm chart for Kubernetes
+    digest: a55aa625228a84f88fb85a7bdf666fe7d39d0f1e4d9fb2c0bb0366b1790f6c53
+    name: flask-chart
+    type: application
+    urls:
+    - https://anastasiya315510.github.io/flask-chart/flask-chart-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-10-23T19:52:56.958310579+03:00"
